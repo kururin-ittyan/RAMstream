@@ -1,0 +1,27 @@
+RAMstream	KEYWORD1
+ramstream	KEYWORD1
+RingBuffer	KEYWORD1
+StateBits	KEYWORD1
+
+push	KEYWORD2
+pop	KEYWORD2
+peek	KEYWORD2
+write	KEYWORD2
+read	KEYWORD2
+size	KEYWORD2
+capacity	KEYWORD2
+available	KEYWORD2
+available_to_write	KEYWORD2
+empty	KEYWORD2
+full	KEYWORD2
+good	KEYWORD2
+fail	KEYWORD2
+eof	KEYWORD2
+state	KEYWORD2
+clear	KEYWORD2
+discard	KEYWORD2
+
+RAMSTREAM_VERSION	LITERAL1
+goodbit	LITERAL1
+eofbit	LITERAL1
+failbit	LITERAL1
